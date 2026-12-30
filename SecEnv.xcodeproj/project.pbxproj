@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C538DFA84C3509F008531E2 /* SecretsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B16925E8ADFFE3F0E25CAA /* SecretsView.swift */; };
+		2B206173E815A3469B603FC1 /* CommandRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A294875F795FB31E2F9422A5 /* CommandRunner.swift */; };
+		3DC08393E1E79755ADE653BE /* ApprovalCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6921B75CAFAC6C55148C41DA /* ApprovalCenter.swift */; };
+		4A4865C6F01ED6F13877BAF7 /* IPC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDA62C9321AC8F3D886CB32 /* IPC.swift */; };
+		624759D816A6B44B1EA3DA62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0EE88F7B12C5D6D505017E0 /* Assets.xcassets */; };
+		688A5EEEEB3234B6584C0AA3 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4B84ACC53E6891492DEF346 /* Keychain.swift */; };
+		7761C1FE887F49C05ABE1B4A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10A24C743C22C430E714DB4D /* Models.swift */; };
+		82131BC740DE6DD51EA732BF /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3ADB66FCE8163634308A49F /* main.swift */; };
+		88554C10CB2FE5260176CD20 /* IPC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDA62C9321AC8F3D886CB32 /* IPC.swift */; };
+		8AD33E71FFA4526C35B41EA0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589A06DC8860A56DF2464481 /* ContentView.swift */; };
+		9730A9682F95194429875C51 /* SocketServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C66CC0AC9A476DCFB74C2B /* SocketServer.swift */; };
+		D17294577B5F9DA441E21588 /* OtherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2184DDF0E66430881095F350 /* OtherViews.swift */; };
+		DC206E2C87288E6A3E76ED96 /* MCP in Frameworks */ = {isa = PBXBuildFile; productRef = 078F70A0A3E9D17675F8046E /* MCP */; };
+		E6FD9FE0C30063BAB27440BA /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57BAB79190D08D1158FAC9B /* AppModel.swift */; };
+		E8F0B62F3D63289D18C80BF8 /* SecEnvApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C815047EB1234A89D189B5B /* SecEnvApp.swift */; };
+		F69BEAC67625DD4B58D10EEC /* Policy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8553B2D2807D68E7B01D1E7F /* Policy.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5E308EE9C5E401D5265FB268 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8200C9B0B34F8A02CFC776A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E36769FB2F518E8DFED4EF33;
+			remoteInfo = "secenv-mcp";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09B16925E8ADFFE3F0E25CAA /* SecretsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretsView.swift; sourceTree = "<group>"; };
+		0DDA62C9321AC8F3D886CB32 /* IPC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPC.swift; sourceTree = "<group>"; };
+		0EF1C4C530947A8DC1C840EB /* secenv-mcp */ = {isa = PBXFileReference; includeInIndex = 0; path = "secenv-mcp"; sourceTree = BUILT_PRODUCTS_DIR; };
+		10A24C743C22C430E714DB4D /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2184DDF0E66430881095F350 /* OtherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherViews.swift; sourceTree = "<group>"; };
+		3946AB1D849099D491220411 /* SecEnv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecEnv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		46C66CC0AC9A476DCFB74C2B /* SocketServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocketServer.swift; sourceTree = "<group>"; };
+		589A06DC8860A56DF2464481 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5C815047EB1234A89D189B5B /* SecEnvApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecEnvApp.swift; sourceTree = "<group>"; };
+		6921B75CAFAC6C55148C41DA /* ApprovalCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalCenter.swift; sourceTree = "<group>"; };
+		7F3329706340BC9AF3A36A7A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8553B2D2807D68E7B01D1E7F /* Policy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Policy.swift; sourceTree = "<group>"; };
+		A294875F795FB31E2F9422A5 /* CommandRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandRunner.swift; sourceTree = "<group>"; };
+		A4B84ACC53E6891492DEF346 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		B0EE88F7B12C5D6D505017E0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F3ADB66FCE8163634308A49F /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		F57BAB79190D08D1158FAC9B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA6F03BF6B8E9B29DDE86685 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC206E2C87288E6A3E76ED96 /* MCP in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06B3B1208DA36EAF75F38C34 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F57BAB79190D08D1158FAC9B /* AppModel.swift */,
+				6921B75CAFAC6C55148C41DA /* ApprovalCenter.swift */,
+				A294875F795FB31E2F9422A5 /* CommandRunner.swift */,
+				A4B84ACC53E6891492DEF346 /* Keychain.swift */,
+				10A24C743C22C430E714DB4D /* Models.swift */,
+				8553B2D2807D68E7B01D1E7F /* Policy.swift */,
+				46C66CC0AC9A476DCFB74C2B /* SocketServer.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		0B4D33CB46FA36F17C7A98F1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				0DDA62C9321AC8F3D886CB32 /* IPC.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		33D053B79CDA234CA127DDA4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				732EA698D8CB47388E74A05A /* App */,
+				88C0B4ED88A1FA163CACC8B4 /* MCPServer */,
+				0B4D33CB46FA36F17C7A98F1 /* Shared */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		65B7F21C148487A222ADA36F = {
+			isa = PBXGroup;
+			children = (
+				33D053B79CDA234CA127DDA4 /* Sources */,
+				B721659E5EE1890E018B7C7C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		732EA698D8CB47388E74A05A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B0EE88F7B12C5D6D505017E0 /* Assets.xcassets */,
+				7F3329706340BC9AF3A36A7A /* Info.plist */,
+				5C815047EB1234A89D189B5B /* SecEnvApp.swift */,
+				06B3B1208DA36EAF75F38C34 /* Core */,
+				CF5864FFE6A662567D6EC35D /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		88C0B4ED88A1FA163CACC8B4 /* MCPServer */ = {
+			isa = PBXGroup;
+			children = (
+				F3ADB66FCE8163634308A49F /* main.swift */,
+			);
+			path = MCPServer;
+			sourceTree = "<group>";
+		};
+		B721659E5EE1890E018B7C7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0EF1C4C530947A8DC1C840EB /* secenv-mcp */,
+				3946AB1D849099D491220411 /* SecEnv.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF5864FFE6A662567D6EC35D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				589A06DC8860A56DF2464481 /* ContentView.swift */,
+				2184DDF0E66430881095F350 /* OtherViews.swift */,
+				09B16925E8ADFFE3F0E25CAA /* SecretsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		23A5BA0E9EDC37144D2DD444 /* SecEnv */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 391F6566E55B7146018D44D2 /* Build configuration list for PBXNativeTarget "SecEnv" */;
+			buildPhases = (
+				55D3E1E40E09201002B9A584 /* Sources */,
+				4C2A732052EBB7F0B3449ABA /* Resources */,
+				1C0C6D4F05B1ECB3CC94444B /* Embed secenv-mcp */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2E1EF75E23AECA6B057DDAF8 /* PBXTargetDependency */,
+			);
+			name = SecEnv;
+			packageProductDependencies = (
+			);
+			productName = SecEnv;
+			productReference = 3946AB1D849099D491220411 /* SecEnv.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E36769FB2F518E8DFED4EF33 /* secenv-mcp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DE68B16099E37250A6B338A /* Build configuration list for PBXNativeTarget "secenv-mcp" */;
+			buildPhases = (
+				F769B5B1355D6E53EF40798C /* Sources */,
+				FA6F03BF6B8E9B29DDE86685 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "secenv-mcp";
+			packageProductDependencies = (
+				078F70A0A3E9D17675F8046E /* MCP */,
+			);
+			productName = "secenv-mcp";
+			productReference = 0EF1C4C530947A8DC1C840EB /* secenv-mcp */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8200C9B0B34F8A02CFC776A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					23A5BA0E9EDC37144D2DD444 = {
+						ProvisioningStyle = Manual;
+					};
+					E36769FB2F518E8DFED4EF33 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = F6752DF607B47EA9456A2AC9 /* Build configuration list for PBXProject "SecEnv" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 65B7F21C148487A222ADA36F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0660821157F301D8C7E2AD32 /* XCRemoteSwiftPackageReference "swift-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B721659E5EE1890E018B7C7C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				23A5BA0E9EDC37144D2DD444 /* SecEnv */,
+				E36769FB2F518E8DFED4EF33 /* secenv-mcp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C2A732052EBB7F0B3449ABA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				624759D816A6B44B1EA3DA62 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1C0C6D4F05B1ECB3CC94444B /* Embed secenv-mcp */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/secenv-mcp",
+			);
+			name = "Embed secenv-mcp";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_FOLDER_PATH)/secenv-mcp",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nDEST=\"${TARGET_BUILD_DIR}/${EXECUTABLE_FOLDER_PATH}/secenv-mcp\"\ncp -f \"${BUILT_PRODUCTS_DIR}/secenv-mcp\" \"$DEST\"\ncodesign --force --sign - --options runtime --identifier dev.secenv.mcp \"$DEST\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		55D3E1E40E09201002B9A584 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6FD9FE0C30063BAB27440BA /* AppModel.swift in Sources */,
+				3DC08393E1E79755ADE653BE /* ApprovalCenter.swift in Sources */,
+				2B206173E815A3469B603FC1 /* CommandRunner.swift in Sources */,
+				8AD33E71FFA4526C35B41EA0 /* ContentView.swift in Sources */,
+				4A4865C6F01ED6F13877BAF7 /* IPC.swift in Sources */,
+				688A5EEEEB3234B6584C0AA3 /* Keychain.swift in Sources */,
+				7761C1FE887F49C05ABE1B4A /* Models.swift in Sources */,
+				D17294577B5F9DA441E21588 /* OtherViews.swift in Sources */,
+				F69BEAC67625DD4B58D10EEC /* Policy.swift in Sources */,
+				E8F0B62F3D63289D18C80BF8 /* SecEnvApp.swift in Sources */,
+				1C538DFA84C3509F008531E2 /* SecretsView.swift in Sources */,
+				9730A9682F95194429875C51 /* SocketServer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F769B5B1355D6E53EF40798C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88554C10CB2FE5260176CD20 /* IPC.swift in Sources */,
+				82131BC740DE6DD51EA732BF /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2E1EF75E23AECA6B057DDAF8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E36769FB2F518E8DFED4EF33 /* secenv-mcp */;
+			targetProxy = 5E308EE9C5E401D5265FB268 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D6E83330A76994EB3E2C65F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.secenv.mcp;
+				PRODUCT_NAME = "secenv-mcp";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		239ABA5DF6775E23A42E6F7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3CB37B277E52D23672A061E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.secenv.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4147CE76F611BC939EB53810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.secenv.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6D7BCA999629BB589D0736AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.secenv.mcp;
+				PRODUCT_NAME = "secenv-mcp";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F25BFBEDAFFCC9068AD84742 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		391F6566E55B7146018D44D2 /* Build configuration list for PBXNativeTarget "SecEnv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CB37B277E52D23672A061E2 /* Debug */,
+				4147CE76F611BC939EB53810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DE68B16099E37250A6B338A /* Build configuration list for PBXNativeTarget "secenv-mcp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D7BCA999629BB589D0736AE /* Debug */,
+				0D6E83330A76994EB3E2C65F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F6752DF607B47EA9456A2AC9 /* Build configuration list for PBXProject "SecEnv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F25BFBEDAFFCC9068AD84742 /* Debug */,
+				239ABA5DF6775E23A42E6F7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0660821157F301D8C7E2AD32 /* XCRemoteSwiftPackageReference "swift-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/modelcontextprotocol/swift-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.12.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		078F70A0A3E9D17675F8046E /* MCP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0660821157F301D8C7E2AD32 /* XCRemoteSwiftPackageReference "swift-sdk" */;
+			productName = MCP;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8200C9B0B34F8A02CFC776A7 /* Project object */;
+}

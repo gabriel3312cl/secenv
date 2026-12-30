@@ -1,0 +1,19 @@
+# Compilación
+build/
+build.noindex/
+DerivedData/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+
+# Índice local de CodeGraph
+.codegraph/
+
+# Secretos locales
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store

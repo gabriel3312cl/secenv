@@ -1,0 +1,60 @@
+name: SecEnv
+options:
+  bundleIdPrefix: dev.secenv
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+packages:
+  MCP:
+    url: https://github.com/modelcontextprotocol/swift-sdk.git
+    exactVersion: 0.12.1
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    ENABLE_HARDENED_RUNTIME: YES
+
+targets:
+  SecEnv:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/Shared
+      - Sources/App
+    dependencies:
+      - target: secenv-mcp
+        embed: false
+    postBuildScripts:
+      - name: Embed secenv-mcp
+        script: |
+          set -e
+          DEST="${TARGET_BUILD_DIR}/${EXECUTABLE_FOLDER_PATH}/secenv-mcp"
+          cp -f "${BUILT_PRODUCTS_DIR}/secenv-mcp" "$DEST"
+          codesign --force --sign - --options runtime --identifier dev.secenv.mcp "$DEST"
+        inputFiles:
+          - $(BUILT_PRODUCTS_DIR)/secenv-mcp
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(EXECUTABLE_FOLDER_PATH)/secenv-mcp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.secenv.app
+        INFOPLIST_FILE: Sources/App/Info.plist
+        ENABLE_APP_SANDBOX: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  secenv-mcp:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/Shared
+      - Sources/MCPServer
+    dependencies:
+      - package: MCP
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.secenv.mcp
+        PRODUCT_NAME: secenv-mcp
